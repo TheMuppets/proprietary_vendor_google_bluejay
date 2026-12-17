@@ -6,14 +6,14 @@ LOCAL_PATH := $(call my-dir)
 
 ifeq ($(TARGET_DEVICE),bluejay)
 
-$(call add-radio-file-sha1-checked,radio/abl.img,34397e85f7710ffa37ae7b2b7b4430caef8282a4)
-$(call add-radio-file-sha1-checked,radio/bl1.img,191d73fd95bb16ba35c597a09b28b70cb1c19705)
-$(call add-radio-file-sha1-checked,radio/bl2.img,3d888e33daf1ac03bd4ea958828b731997b92e33)
-$(call add-radio-file-sha1-checked,radio/bl31.img,596540d56ee98d6a2be794073965fea318c27a78)
-$(call add-radio-file-sha1-checked,radio/gsa.img,456fb58f628530dbab900b92a08b2d87fbc87a5f)
-$(call add-radio-file-sha1-checked,radio/ldfw.img,741125fe6410937e7d080d6dd6e2e4cc852839b3)
-$(call add-radio-file-sha1-checked,radio/modem.img,a2e78ff4c20dc33755b6d6b6cd039a23c3cbfe87)
-$(call add-radio-file-sha1-checked,radio/pbl.img,ff16ed0f9a5818a96ee82f07808134851d0746d9)
-$(call add-radio-file-sha1-checked,radio/tzsw.img,cb2aedc737dd9300cbc9beb4c08a3124985c6f59)
+$(call add-radio-file-sha1-checked,radio/abl.img,39bab417777a29d7ab5294736325ae680ff6ad2a)
+$(call add-radio-file-sha1-checked,radio/bl1.img,4e33f7e0cbdd7a431e7b77b29813250f0e5831dc)
+$(call add-radio-file-sha1-checked,radio/bl2.img,420e6418ba3a840b3ccfc43d7d2fa1b0396332ae)
+$(call add-radio-file-sha1-checked,radio/bl31.img,eb261a466528cfebf3c0aa8a330f969cbaae04ae)
+$(call add-radio-file-sha1-checked,radio/gsa.img,8bdbf1a641cff08b56b123bd7f1a954e06a163f6)
+$(call add-radio-file-sha1-checked,radio/ldfw.img,1e5c7d179aa5603974b49dfa655b2654c5fbcd96)
+$(call add-radio-file-sha1-checked,radio/modem.img,3f6d60767876edbd6d8944cdfe95d5c811df4c42)
+$(call add-radio-file-sha1-checked,radio/pbl.img,0db2e19a212fd73ae05b507243a96cbf09baac2d)
+$(call add-radio-file-sha1-checked,radio/tzsw.img,684e015b46ab51250978b1e32dcc8f330535ec53)
 
 endif

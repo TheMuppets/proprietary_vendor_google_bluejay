@@ -23,6 +23,7 @@ PRODUCT_COPY_FILES += \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/agms_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/agms_us.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/ahamo_jp.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/ahamo_jp.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/airbus_de.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/airbus_de.pb \
+    vendor/google/bluejay/proprietary/product/etc/CarrierSettings/airbus_es.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/airbus_es.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/airbus_fr.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/airbus_fr.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/airtel_in.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/airtel_in.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/airtel_lk.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/airtel_lk.pb \
@@ -35,6 +36,7 @@ PRODUCT_COPY_FILES += \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/altice_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/altice_us.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/alticeroaming_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/alticeroaming_us.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/amarisoft_satellite.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/amarisoft_satellite.pb \
+    vendor/google/bluejay/proprietary/product/etc/CarrierSettings/amigo_pt.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/amigo_pt.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/andorratelecom_ad.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/andorratelecom_ad.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/annatel_il.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/annatel_il.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/antel_uy.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/antel_uy.pb \
@@ -108,6 +110,7 @@ PRODUCT_COPY_FILES += \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/claro_pr.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/claro_pr.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/cloud9_gb.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/cloud9_gb.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/cloudcore_ca.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/cloudcore_ca.pb \
+    vendor/google/bluejay/proprietary/product/etc/CarrierSettings/cmcc_cn.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/cmcc_cn.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/cogeco_ca.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/cogeco_ca.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/com4_no.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/com4_no.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/comcastbusiness_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/comcastbusiness_us.pb \
@@ -124,14 +127,18 @@ PRODUCT_COPY_FILES += \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/cox_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/cox_us.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/cricket5g_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/cricket5g_us.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/cricket_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/cricket_us.pb \
+    vendor/google/bluejay/proprietary/product/etc/CarrierSettings/csl_hk.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/csl_hk.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/cspire_nl.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/cspire_nl.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/cspire_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/cspire_us.pb \
+    vendor/google/bluejay/proprietary/product/etc/CarrierSettings/ct_cn.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/ct_cn.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/ct_mo.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/ct_mo.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/ctm_mo.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/ctm_mo.pb \
+    vendor/google/bluejay/proprietary/product/etc/CarrierSettings/cu_cn.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/cu_cn.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/cytamobile_cy.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/cytamobile_cy.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/default.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/default.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/defensemobile_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/defensemobile_us.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/dialog_lk.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/dialog_lk.pb \
+    vendor/google/bluejay/proprietary/product/etc/CarrierSettings/digi_be.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/digi_be.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/digi_hu.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/digi_hu.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/digi_it.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/digi_it.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/digi_my.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/digi_my.pb \
@@ -161,6 +168,7 @@ PRODUCT_COPY_FILES += \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/enreach_nl.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/enreach_nl.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/entel_cl.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/entel_cl.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/entel_pe.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/entel_pe.pb \
+    vendor/google/bluejay/proprietary/product/etc/CarrierSettings/epic_cy.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/epic_cy.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/epic_mt.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/epic_mt.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/eplus_de.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/eplus_de.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/erate_no.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/erate_no.pb \
@@ -180,6 +188,7 @@ PRODUCT_COPY_FILES += \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/fi_tmo_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/fi_tmo_us.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/fido_ca.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/fido_ca.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/finetwork_es.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/finetwork_es.pb \
+    vendor/google/bluejay/proprietary/product/etc/CarrierSettings/firstnet5gsa_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/firstnet5gsa_us.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/firstnet_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/firstnet_us.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/firstnetpacific2_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/firstnetpacific2_us.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/firstnetpacific_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/firstnetpacific_us.pb \
@@ -253,6 +262,7 @@ PRODUCT_COPY_FILES += \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/lebara_nl.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/lebara_nl.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/lebara_sa.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/lebara_sa.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/legos_fr.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/legos_fr.pb \
+    vendor/google/bluejay/proprietary/product/etc/CarrierSettings/lexvor_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/lexvor_us.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/lguplus_kr.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/lguplus_kr.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/liberty_pr.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/liberty_pr.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/libertymobile_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/libertymobile_us.pb \
@@ -312,6 +322,7 @@ PRODUCT_COPY_FILES += \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/mucho_ch.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/mucho_ch.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/mvnoconnect_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/mvnoconnect_us.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/naf2_no.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/naf2_no.pb \
+    vendor/google/bluejay/proprietary/product/etc/CarrierSettings/naf3_no.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/naf3_no.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/naf_no.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/naf_no.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/natcom_ht.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/natcom_ht.pb \
     vendor/google/bluejay/proprietary/product/etc/CarrierSettings/ncell_np.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/ncell_np.pb \
@@ -652,7 +663,6 @@ PRODUCT_COPY_FILES += \
     vendor/google/bluejay/proprietary/product/etc/firmware/music_detector.sound_model_2:$(TARGET_COPY_OUT_PRODUCT)/etc/firmware/music_detector.sound_model_2 \
     vendor/google/bluejay/proprietary/product/etc/firmware/music_detector.sound_model_tflite:$(TARGET_COPY_OUT_PRODUCT)/etc/firmware/music_detector.sound_model_tflite \
     vendor/google/bluejay/proprietary/product/etc/libnfc-nci.conf:$(TARGET_COPY_OUT_PRODUCT)/etc/libnfc-nci.conf \
-    vendor/google/bluejay/proprietary/product/etc/permissions/androidx.camera.extensions.impl.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/androidx.camera.extensions.impl.xml \
     vendor/google/bluejay/proprietary/product/etc/permissions/com.android.omadm.service.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.android.omadm.service.xml \
     vendor/google/bluejay/proprietary/product/etc/permissions/com.android.sdm.plugins.connmo.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.android.sdm.plugins.connmo.xml \
     vendor/google/bluejay/proprietary/product/etc/permissions/com.android.sdm.plugins.dcmo.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.android.sdm.plugins.dcmo.xml \
@@ -691,7 +701,6 @@ PRODUCT_COPY_FILES += \
     vendor/google/bluejay/proprietary/system_ext/etc/permissions/com.android.omadm.radioconfig.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.android.omadm.radioconfig.xml \
     vendor/google/bluejay/proprietary/system_ext/etc/permissions/com.google.android.camera.experimental2022_system.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.google.android.camera.experimental2022_system.xml \
     vendor/google/bluejay/proprietary/system_ext/etc/permissions/com.google.android.camera.extensions.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.google.android.camera.extensions.xml \
-    vendor/google/bluejay/proprietary/system_ext/etc/permissions/com.google.android.camerax.extensions.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.google.android.camerax.extensions.xml \
     vendor/google/bluejay/proprietary/system_ext/etc/permissions/com.google.euiccpixel.permissions.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.google.euiccpixel.permissions.xml \
     vendor/google/bluejay/proprietary/system_ext/etc/permissions/com.google.euiccpixel.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.google.euiccpixel.xml \
     vendor/google/bluejay/proprietary/system_ext/etc/permissions/com.google.pixel.camera.connectivity.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.google.pixel.camera.connectivity.xml \
@@ -761,7 +770,6 @@ PRODUCT_PACKAGES += \
     com.android.hotwordenrollment.common.util \
     com.google.android.camera.experimental2022_system \
     com.google.android.camera.extensions \
-    com.google.android.camerax.extensions \
     com.google.pixel.camera.connectivity \
     com.google.pixel.camera.services.cameraidremapper \
     com.google.pixel.camera.services.lyricconfigprovider \
@@ -774,8 +782,6 @@ PRODUCT_PACKAGES += \
     vendor.google.edgetpu_app_service@1.0-service.xml \
     android.hardware.boot-service.default_recovery-pixel.xml \
     android.hardware.health-service.gs101_recovery.xml \
-    dump_modem \
-    gpuflag \
     gs_watchdogd \
     vendor.google.edgetpu_app_service@1.0-service \
     android.hardware.boot-service.default_recovery-pixel \
@@ -1024,7 +1030,6 @@ PRODUCT_COPY_FILES += \
     vendor/google/bluejay/proprietary/vendor/etc/media_codecs_performance.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_performance.xml \
     vendor/google/bluejay/proprietary/vendor/etc/media_codecs_performance_c2.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_performance_c2.xml \
     vendor/google/bluejay/proprietary/vendor/etc/media_profiles_V1_0.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_V1_0.xml \
-    vendor/google/bluejay/proprietary/vendor/etc/memory-limiter-config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/memory-limiter-config.xml \
     vendor/google/bluejay/proprietary/vendor/etc/mixer_paths.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mixer_paths.xml \
     vendor/google/bluejay/proprietary/vendor/etc/modem/Pixel_Default.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/modem/Pixel_Default.cfg \
     vendor/google/bluejay/proprietary/vendor/etc/modem/Pixel_Default.nprf:$(TARGET_COPY_OUT_VENDOR)/etc/modem/Pixel_Default.nprf \
@@ -2074,8 +2079,6 @@ PRODUCT_PACKAGES += \
     libmetrics_logger \
     liboemservice \
     libpixelatoms_defs \
-    libprotobuf-cpp-full-6.33.5-absl20260526 \
-    libprotobuf-cpp-lite-6.33.5-absl20260526 \
     libril_gfeature \
     libril_sitril \
     libsensorsuez \
@@ -2097,11 +2100,12 @@ PRODUCT_PACKAGES += \
     pixelatoms-cpp \
     sensors.usf \
     liboffloadeffect \
+    usf_sensor_hal_flags_c_lib \
     vendor.google.battery_mitigation-V1-ndk \
     vendor.google.battery_mitigation.service_static \
     vendor.google.whitechapel.audio.audioext@4.0 \
+    vendor.google.whitechapel.audio.extension-V10-ndk \
     vendor.google.whitechapel.audio.extension-V5-ndk \
-    vendor.google.whitechapel.audio.extension-V8-ndk \
     vendor.radio.base \
     vendor.radio.protocol.sit.base \
     vendor.radio.protocol.sit.json \
@@ -2143,6 +2147,7 @@ PRODUCT_PACKAGES += \
     libedgetpu_util \
     libgf_hal \
     libgpuflag_aconfig_rust \
+    libgpuflag_img_aconfig_rust \
     libgril_oem-google \
     libmemtrack-pixel \
     libmodem_svc_proto_legacy_soong \
@@ -2167,7 +2172,7 @@ PRODUCT_PACKAGES += \
     vendor.google.google_battery-V5-ndk \
     vendor_chre_atoms_log \
     vendor_chre_metrics-cpp \
-    com.google.android.widevine-15027108-cp2a \
+    com.google.android.widevine-15719561 \
     com.google.pixel.camera.hal \
     com.google.pixel.euicc.update \
     com.google.pixel.wifi.ext \
@@ -2212,6 +2217,7 @@ PRODUCT_PACKAGES += \
     dump_exynos_display \
     dump_fingerprint \
     dump_gsc \
+    dump_modem \
     dump_modemlog \
     dump_perf \
     dump_pixel_metrics \
@@ -2222,6 +2228,7 @@ PRODUCT_PACKAGES += \
     dump_storage \
     dump_thermal \
     dump_trusty \
+    gpuflag \
     android.hardware.authsecret-service.citadel \
     android.hardware.biometrics.fingerprint-service.goodix \
     android.hardware.bluetooth-service.bcmbtlinux \
